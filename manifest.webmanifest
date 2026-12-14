@@ -1,0 +1,18 @@
+{
+  "name": "龙南的四季 · 大庆市龙南小学",
+  "short_name": "龙南的四季",
+  "lang": "zh-CN",
+  "display": "standalone",
+  "start_url": "./",
+  "scope": "./",
+  "orientation": "landscape",
+  "theme_color": "#74c6ea",
+  "background_color": "#fdf8e7",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
